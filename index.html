@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strength in Numbers | Vega Conflict Tribute</title>
+  <meta name="description" content="Strength in Numbers: a Vega Conflict tribute song honoring Archangel, SS MIR, Eternal Blunt, Tech 49, and Angel." />
+  <style>
+    :root {
+      --bg: #050713;
+      --panel: rgba(12, 16, 34, 0.78);
+      --text: #eef3ff;
+      --muted: #b7bfd8;
+      --accent: #9d7cff;
+      --line: rgba(255, 255, 255, 0.18);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(117, 79, 255, 0.35), transparent 35%),
+        radial-gradient(circle at 80% 35%, rgba(36, 132, 255, 0.20), transparent 30%),
+        linear-gradient(180deg, #060714 0%, #02030a 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(1120px, 94vw);
+      margin: 0 auto;
+      padding: 42px 0 64px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(280px, 470px) 1fr;
+      gap: 34px;
+      align-items: center;
+      padding: 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: 0 28px 90px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(10px);
+    }
+
+    .cover {
+      width: 100%;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 6vw, 5.8rem);
+      line-height: 0.92;
+      margin: 0 0 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-shadow: 0 0 22px rgba(157, 124, 255, 0.42);
+    }
+
+    .subtitle {
+      font-size: clamp(1.08rem, 2vw, 1.45rem);
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0 0 22px;
+    }
+
+    .leaders {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 24px;
+    }
+
+    .leaders span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 13px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #e8eaff;
+      font-size: 0.96rem;
+    }
+
+    audio, video {
+      width: 100%;
+      margin-top: 12px;
+      border-radius: 14px;
+    }
+
+    .section {
+      margin-top: 30px;
+      padding: 28px;
+      background: rgba(12, 16, 34, 0.68);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 1.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .lyrics {
+      column-width: 350px;
+      column-gap: 34px;
+      color: var(--muted);
+      line-height: 1.72;
+      font-size: 1rem;
+      white-space: pre-line;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 32px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding: 20px; }
+      .page { padding-top: 18px; }
+      h1 { font-size: clamp(2.4rem, 13vw, 4rem); }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <img class="cover" src="assets/cover/strength-in-numbers-cover.png" alt="Strength in Numbers tribute cover art" />
+      <div>
+        <div class="eyebrow">A Vega Conflict Tribute</div>
+        <h1>Strength<br />in Numbers</h1>
+        <p class="subtitle">A heroic tribute song celebrating the five original leaders who helped form the Strength in Numbers alliance.</p>
+        <div class="leaders" aria-label="Honored leaders">
+          <span>Archangel</span>
+          <span>SS MIR</span>
+          <span>Eternal Blunt</span>
+          <span>Tech 49</span>
+          <span>Angel</span>
+        </div>
+        <audio controls preload="metadata">
+          <source src="audio/strength-in-numbers.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Video</h2>
+      <video controls poster="assets/cover/strength-in-numbers-cover.png">
+        <source src="video/strength-in-numbers.mp4" type="video/mp4" />
+        Your browser does not support the video element.
+      </video>
+    </section>
+
+    <section class="section">
+      <h2>Lyrics</h2>
+      <div class="lyrics">Out in the stars where the warships fly,
+We found our place beneath a burning sky.
+Through Vega fire and the endless night,
+Five names rose up and became our light.
+
+Archangel watched with a guardian’s flame,
+SS MIR carried honor in the name.
+Eternal Blunt stood steady and true,
+Tech 49 knew just what to do.
+
+And Angel called us forward, never backing down,
+Built from the ashes, we claimed our ground.
+Side by side, through the battle cries,
+We became stronger under Vega skies.
+
+Strength in Numbers, we rise as one,
+Five original leaders, where it all begun.
+Through the fire, through the fight,
+We lit the dark with alliance light.
+
+Strength in Numbers, hearts of steel,
+Every ship, every scar, every victory real.
+Archangel, SS MIR, Eternal Blunt,
+Tech 49 and Angel led the front.
+
+We weren’t just pilots chasing fame,
+We were a family forged in flame.
+Every sector, every raid, every stand,
+Was built by courage and a steady hand.
+
+When enemies came and the cannons roared,
+We held the line and pushed for more.
+No one forgotten, no one alone,
+The fleet became a kingdom of its own.
+
+Raise the banners, sound the call,
+We remember those who built it all.
+In every battle, in every name,
+The legacy still burns the same.
+
+Across the stars, through every zone,
+Strength in Numbers stands as home.</div>
+    </section>
+
+    <p class="footer">Fan-made tribute project. Not affiliated with or endorsed by Vega Conflict.</p>
+  </main>
+</body>
+</html>
